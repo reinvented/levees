@@ -165,9 +165,10 @@ table.levees th {
   text-align: center;
 }
 table.levees td.levee_start,
-table.levees td.levee_end
+table.levees td.levee_end,
+table.levees td.levee_details
 {
-white-space: nowrap;
+  white-space: nowrap;
 }
 table.levees tr td:nth-child(4)  {
   line-height: 1.5;
@@ -298,6 +299,22 @@ jQuery('#charlottetownonly').change(function () {
 			<th>Ends</th>
 			<th class='levee_details'>Details</th>
 			</tr></thead><tbody>
+		<tr class="charlottetown allages commercial">
+			<td class="levee_name"><b>Timothy's Coffee and Campbell Webster</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.23618,-63.12722#map=19/46.23618/-63.12722">Timothy's Coffee<br><span class='levee_street'>154 Great George Street, Charlottetown, PE</a></span></span></td>
+			<td class="levee_start">8:00 AM</td>
+			<td class="levee_end">10:00 AM</td>
+			<td class="levee_details">			♿ Accessible
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
+		<tr class="notcharlottetown allages noncommercial">
+			<td class="levee_name"><b>Town of O'Leary</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.708537,-64.227437#map=19/46.708537/-64.227437">O'Leary Legion<br><span class='levee_street'>18 Community Street, O'Leary, PE</a></span></span></td>
+			<td class="levee_start">9:30 AM</td>
+			<td class="levee_end">12:00 PM</td>
+			<td class="levee_details">			⛔️ Not accessible
+			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
 			<td class="levee_name"><b>Lieutenant Governor</b><br>
 			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.231242,-63.136109#map=19/46.231242/-63.136109">Government House<br><span class='levee_street'>1 Terry Fox Drive, Charlottetown, PE</a></span></span></td>
@@ -322,6 +339,15 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_start">10:30 AM</td>
 			<td class="levee_end">12:00 PM</td>
 			<td class="levee_details">			♿ Accessible
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
+		<tr class="notcharlottetown allages noncommercial">
+			<td class="levee_name"><b>Premier Rob Lantz (Summerside)</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.392956565752,-63.795737960896#map=19/46.392956565752/-63.795737960896">Summerside Shipyard<br><span class='levee_street'>370 Water St, Summerside, PE</a></span></span></td>
+			<td class="levee_start">11:00 AM</td>
+			<td class="levee_end">12:30 PM</td>
+			<td class="levee_details">			♿ Accessible
+			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
 			<td class="levee_name"><b>University of PEI</b><br>
@@ -330,6 +356,14 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_end">12:30 PM</td>
 			<td class="levee_details">			♿ Accessible
 			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
+		<tr class="notcharlottetown allages noncommercial">
+			<td class="levee_name"><b>Town of Borden-Carleton</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.253327025288,-63.691549901847#map=19/46.253327025288/-63.691549901847">Borden Legion<br><span class='levee_street'>240 Main Street, Borden-Carleton, PE</a></span></span></td>
+			<td class="levee_start">11:00 AM</td>
+			<td class="levee_end">4:00 PM</td>
+			<td class="levee_details">			♿ Accessible
 			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
@@ -341,12 +375,21 @@ jQuery('#charlottetownonly').change(function () {
 			<br>🚾 Gender-inclusive washrooms
 			<br>🆓 Free food and/or drink
 			</td>		</tr>
+		<tr class="notcharlottetown allages noncommercial">
+			<td class="levee_name"><b>Mayor of Kensington</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.437315,-63.637422#map=19/46.437315/-63.637422">Family and Friends Restaurant<br><span class='levee_street'>45 Broadway St N, Kensington, PE</a></span></span></td>
+			<td class="levee_start">11:30 AM</td>
+			<td class="levee_end">1:00 PM</td>
+			<td class="levee_details">			♿ Accessible
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown allages commercial">
 			<td class="levee_name"><b>Gahan House</b><br>
 			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.2334415,-63.1258487#map=19/46.2334415/-63.1258487"><span class='levee_street'>126 Sydney Street, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">11:30 AM</td>
 			<td class="levee_end">3:30 PM</td>
 			<td class="levee_details">			⛔️ Not accessible
+			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
 			<td class="levee_name"><b>Town of Stratford</b><br>
@@ -354,6 +397,7 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_start">12:00 PM</td>
 			<td class="levee_end">1:30 PM</td>
 			<td class="levee_details">			♿ Accessible
+			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown allages commercial">
 			<td class="levee_name"><b>PEI Brewing Company</b><br>
@@ -361,6 +405,7 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_start">12:00 PM</td>
 			<td class="levee_end">2:00 PM</td>
 			<td class="levee_details">			♿ Accessible
+			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown allages commercial">
 			<td class="levee_name"><b>Hunter's Ale House</b><br>
@@ -368,6 +413,14 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_start">12:00 PM</td>
 			<td class="levee_end">3:00 PM</td>
 			<td class="levee_details">			⛔️ Not accessible
+			</td>		</tr>
+		<tr class="charlottetown 19plus noncommercial">
+			<td class="levee_name"><b>Royal Canadian Legion - Charlottetown</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.233024,-63.12922#map=19/46.233024/-63.12922">Charlottetown Legion<br><span class='levee_street'>99 Pownal Street, Charlottetown, PE</a></span></span></td>
+			<td class="levee_start">1:00 PM</td>
+			<td class="levee_end">3:00 PM</td>
+			<td class="levee_details">			♿ Accessible
+			<br>🛑 19+ only
 			</td>		</tr>
 		<tr class="charlottetown 19plus noncommercial">
 			<td class="levee_name"><b>St. John's & Victoria Lodge No. 1, A.F. & A.M.</b><br>
@@ -386,7 +439,6 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_end">5:00 PM</td>
 			<td class="levee_details">			♿ Accessible
 			<br>🚾 Gender-inclusive washrooms
-			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
 			<td class="levee_name"><b>Town of Cornwall</b><br>
@@ -394,6 +446,7 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_start">1:30 PM</td>
 			<td class="levee_end">3:00 PM</td>
 			<td class="levee_details">			♿ Accessible
+			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown allages commercial">
 			<td class="levee_name"><b>Garden Home</b><br>
@@ -410,6 +463,7 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_start">2:00 PM</td>
 			<td class="levee_end">4:00 PM</td>
 			<td class="levee_details">			♿ Accessible
+			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown 19plus commercial">
 			<td class="levee_name"><b>The Alley</b><br>
@@ -418,6 +472,14 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_end">4:00 PM</td>
 			<td class="levee_details">			♿ Accessible
 			<br>🛑 19+ only
+			<br>🚾 Gender-inclusive washrooms
+			</td>		</tr>
+		<tr class="charlottetown allages noncommercial">
+			<td class="levee_name"><b>Premier Rob Lantz (Charlottetown)</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.234419,-63.127261#map=19/46.234419/-63.127261">Confederation Centre of the Arts<br><span class='levee_street'>145 Richmond St, Charlottetown, PE</a></span></span></td>
+			<td class="levee_start">3:00 PM</td>
+			<td class="levee_end">4:30 PM</td>
+			<td class="levee_details">			♿ Accessible
 			<br>🚾 Gender-inclusive washrooms
 			<br>🆓 Free food and/or drink
 			</td>		</tr>
@@ -450,7 +512,6 @@ jQuery('#charlottetownonly').change(function () {
 			<td class="levee_end">7:00 PM</td>
 			<td class="levee_details">			♿ Accessible
 			<br>🚾 Gender-inclusive washrooms
-			<br>🆓 Free food and/or drink
 			</td>		</tr>
 		<tr class="charlottetown 19plus noncommercial">
 			<td class="levee_name"><b>Charlottetown Firefighters Club</b><br>
@@ -524,6 +585,40 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
+        "name": "Timothy's Coffee and Campbell Webster 2027 New Years Levee",
+        "startDate": "2027-01-01 08:00:00",
+        "endDate": "2027-01-01 10:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "Timothy's Coffee",
+            "address": "154 Great George Street, Charlottetown, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.23618,
+                "longitude": -63.12722
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
+        "name": "Town of O'Leary 2027 New Years Levee",
+        "startDate": "2027-01-01 09:30:00",
+        "endDate": "2027-01-01 12:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "O'Leary Legion",
+            "address": "18 Community Street, O'Leary, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.708537,
+                "longitude": -64.227437
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
         "name": "Lieutenant Governor 2027 New Years Levee",
         "startDate": "2027-01-01 10:00:00",
         "endDate": "2027-01-01 11:30:00",
@@ -575,6 +670,23 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
+        "name": "Premier Rob Lantz (Summerside) 2027 New Years Levee",
+        "startDate": "2027-01-01 11:00:00",
+        "endDate": "2027-01-01 12:30:00",
+        "location": {
+            "@type": "Place",
+            "name": "Summerside Shipyard",
+            "address": "370 Water St, Summerside, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.392956565751824,
+                "longitude": -63.795737960896076
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
         "name": "University of PEI 2027 New Years Levee",
         "startDate": "2027-01-01 11:00:00",
         "endDate": "2027-01-01 12:30:00",
@@ -592,6 +704,23 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
+        "name": "Town of Borden-Carleton 2027 New Years Levee",
+        "startDate": "2027-01-01 11:00:00",
+        "endDate": "2027-01-01 16:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "Borden Legion",
+            "address": "240 Main Street, Borden-Carleton, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.25332702528792,
+                "longitude": -63.69154990184652
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
         "name": "HMCS Queen Charlotte 2027 New Years Levee",
         "startDate": "2027-01-01 11:30:00",
         "endDate": "2027-01-01 13:00:00",
@@ -603,6 +732,23 @@ jQuery('#charlottetownonly').change(function () {
                 "@type": "GeoCoordinates",
                 "latitude": 46.236969,
                 "longitude": -63.11711
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
+        "name": "Mayor of Kensington 2027 New Years Levee",
+        "startDate": "2027-01-01 11:30:00",
+        "endDate": "2027-01-01 13:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "Family and Friends Restaurant",
+            "address": "45 Broadway St N, Kensington, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.437315,
+                "longitude": -63.637422
             }
         }
     },
@@ -671,6 +817,23 @@ jQuery('#charlottetownonly').change(function () {
                 "@type": "GeoCoordinates",
                 "latitude": 46.23738265338781,
                 "longitude": -63.126085903063306
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
+        "name": "Royal Canadian Legion - Charlottetown 2027 New Years Levee",
+        "startDate": "2027-01-01 13:00:00",
+        "endDate": "2027-01-01 15:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "Charlottetown Legion",
+            "address": "99 Pownal Street, Charlottetown, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.233024,
+                "longitude": -63.12922
             }
         }
     },
@@ -773,6 +936,23 @@ jQuery('#charlottetownonly').change(function () {
                 "@type": "GeoCoordinates",
                 "latitude": 46.234996,
                 "longitude": -63.124575
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
+        "name": "Premier Rob Lantz (Charlottetown) 2027 New Years Levee",
+        "startDate": "2027-01-01 15:00:00",
+        "endDate": "2027-01-01 16:30:00",
+        "location": {
+            "@type": "Place",
+            "name": "Confederation Centre of the Arts",
+            "address": "145 Richmond St, Charlottetown, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.234419,
+                "longitude": -63.127261
             }
         }
     },

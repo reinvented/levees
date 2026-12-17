@@ -238,7 +238,7 @@ function makeHTML($row) {
     $tmp .= "\t\t\t" . '<br>🚾 Gender-inclusive washrooms'. "\n";
   }
 
-  if ($row['genderinclusive']) {
+  if ($row['freefood']) {
     $tmp .= "\t\t\t" . '<br>🆓 Free food and/or drink'. "\n";
   }
 
