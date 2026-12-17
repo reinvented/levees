@@ -2,26 +2,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Timothy's Coffee and Campbell Webster 2025 New Years Levee",
-        "startDate": "2026-01-01 08:00:00",
-        "endDate": "2026-01-01 10:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Timothy's Coffee",
-            "address": "154 Great George Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23618,
-                "longitude": -63.12722
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Lieutenant Governor 2025 New Years Levee",
-        "startDate": "2026-01-01 10:00:00",
-        "endDate": "2026-01-01 11:30:00",
+        "name": "Lieutenant Governor 2027 New Years Levee",
+        "startDate": "2027-01-01 10:00:00",
+        "endDate": "2027-01-01 11:30:00",
         "location": {
             "@type": "Place",
             "name": "Government House",
@@ -36,9 +19,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Rotary Club of Charlottetown 2025 New Years Levee",
-        "startDate": "2026-01-01 10:00:00",
-        "endDate": "2026-01-01 12:00:00",
+        "name": "Rotary Club of Charlottetown 2027 New Years Levee",
+        "startDate": "2027-01-01 10:00:00",
+        "endDate": "2027-01-01 12:00:00",
         "location": {
             "@type": "Place",
             "name": "Beaconsfield Carriage House",
@@ -53,43 +36,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Mayor of Charlottetown 2025 New Years Levee",
-        "startDate": "2026-01-01 10:30:00",
-        "endDate": "2026-01-01 12:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Charlottetown City Hall",
-            "address": "199 Queen St, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.235354,
-                "longitude": -63.129549
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of O'Leary 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 12:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "O'Leary Legion",
-            "address": "18 Community Street, O'Leary, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.708537,
-                "longitude": -64.227437
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "University of PEI 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 12:30:00",
+        "name": "University of PEI 2027 New Years Levee",
+        "startDate": "2027-01-01 11:00:00",
+        "endDate": "2027-01-01 12:30:00",
         "location": {
             "@type": "Place",
             "name": "Faculty of Sustainable Design Engineering",
@@ -104,77 +53,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Morell Fire Department 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 13:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Morell Fire Hall",
-            "address": "15 Park Street, Morell, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.41549700164353,
-                "longitude": -62.70461045767023
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "The Haviland Club 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 13:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "The Haviland Club",
-            "address": "2 Haviland St, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23058,
-                "longitude": -63.12783
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Gahan House 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Gahan House",
-            "address": "126 Sydney Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.2334415,
-                "longitude": -63.1258487
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of Borden-Carleton 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Borden Legion",
-            "address": "240 Main Street, Borden-Carleton, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.25332702528792,
-                "longitude": -63.69154990184652
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "HMCS Queen Charlotte 2025 New Years Levee",
-        "startDate": "2026-01-01 11:30:00",
-        "endDate": "2026-01-01 13:00:00",
+        "name": "HMCS Queen Charlotte 2027 New Years Levee",
+        "startDate": "2027-01-01 11:30:00",
+        "endDate": "2027-01-01 13:00:00",
         "location": {
             "@type": "Place",
             "name": "HMCS Queen Charlotte",
@@ -189,128 +70,26 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Mayor of Kensington 2025 New Years Levee",
-        "startDate": "2026-01-01 11:30:00",
-        "endDate": "2026-01-01 13:00:00",
+        "name": "Gahan House 2027 New Years Levee",
+        "startDate": "2027-01-01 11:30:00",
+        "endDate": "2027-01-01 15:30:00",
         "location": {
             "@type": "Place",
-            "name": "Family and Friends Restaurant",
-            "address": "45 Broadway St N, Kensington, PE",
+            "name": "Gahan House",
+            "address": "126 Sydney Street, Charlottetown, PE",
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 46.437315,
-                "longitude": -63.637422
+                "latitude": 46.2334415,
+                "longitude": -63.1258487
             }
         }
     },
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Royal Canadian Legion - Summerside 2025 New Years Levee",
-        "startDate": "2026-01-01 11:30:00",
-        "endDate": "2026-01-01 13:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Summerside Legion",
-            "address": "340 Notre Dame St., Summerside, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.3959,
-                "longitude": -63.79322
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Prince Edward Island Regiment 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 13:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "Col J David Stewart Armoury",
-            "address": "1 Haviland Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.22955,
-                "longitude": -63.12798
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of Stratford 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 13:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "Stratford Town Centre",
-            "address": "234 Shakespeare Dr., Stratford, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.22673,
-                "longitude": -63.08747
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "PEI Brewing Company 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "PEI Brewing Company",
-            "address": "96 Kensington Road, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.252408,
-                "longitude": -63.115262
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "The Old General Catering House 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "The Old General Catering House",
-            "address": "9387 Main Street North, Murray River, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.01509673382914,
-                "longitude": -62.6119530164391
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "West Prince Curling Club 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Mill River Resort",
-            "address": "72 Mill River Resort Road, Woodstock, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.742957828045284,
-                "longitude": -64.16707775872828
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Hunter's Ale House 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 15:00:00",
+        "name": "Hunter's Ale House 2027 New Years Levee",
+        "startDate": "2027-01-01 12:00:00",
+        "endDate": "2027-01-01 15:00:00",
         "location": {
             "@type": "Place",
             "name": "Hunter's Ale House",
@@ -325,111 +104,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Copper Bottom Brewing 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Copper Bottom Brewing",
-            "address": "567 Main Street, Montague, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.163479,
-                "longitude": -62.647043
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Royal Canadian Legion - O'Leary 2025 New Years Levee",
-        "startDate": "2026-01-01 12:30:00",
-        "endDate": "2025-01-01 19:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "O'Leary Legion",
-            "address": "69 Ellis Ave., O'Leary, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.708537,
-                "longitude": -64.227437
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Bishop of Charlottetown 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "SDU Place",
-            "address": "45 Great George Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23342,
-                "longitude": -63.12464
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Morell & Area Development Corporation 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Morell Credit Union Rink",
-            "address": "59 Queen Elizabeth, Morell, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.41485,
-                "longitude": -62.70246
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Royal Canadian Legion - Charlottetown 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Charlottetown Legion",
-            "address": "99 Pownal Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.233024,
-                "longitude": -63.12922
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Royal Canadian Legion - Wellington 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Wellington Legion",
-            "address": "97 Sunset Dr, Wellington, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.458652,
-                "longitude": -64.008398
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "St. John's & Victoria Lodge No. 1, A.F. & A.M. 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 15:00:00",
+        "name": "St. John's & Victoria Lodge No. 1, A.F. & A.M. 2027 New Years Levee",
+        "startDate": "2027-01-01 13:00:00",
+        "endDate": "2027-01-01 15:00:00",
         "location": {
             "@type": "Place",
             "name": "Masonic Temple",
@@ -444,94 +121,26 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Royal Canadian Legion - Tignish 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 17:00:00",
+        "name": "John Brown Grille 2027 New Years Levee",
+        "startDate": "2027-01-01 13:00:00",
+        "endDate": "2027-01-01 17:00:00",
         "location": {
             "@type": "Place",
-            "name": "Tignish Legion",
-            "address": "221 Phillip Street, Tignish, PE",
+            "name": "John Brown Grille",
+            "address": "132 Richmond Street, Charlottetown, PE",
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 46.94878,
-                "longitude": -64.035537
+                "latitude": 46.23380091519758,
+                "longitude": -63.12658856090463
             }
         }
     },
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Village Green Brewery  2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Village Green Brewery ",
-            "address": "30 Church Street, Cornwall, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.22849269976965,
-                "longitude": -63.217572230197526
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "City of Summerside 2025 New Years Levee",
-        "startDate": "2026-01-01 13:30:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "City Hall",
-            "address": "275 Fitzroy Street, Summerside, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.393032,
-                "longitude": -63.790607
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of Cornwall 2025 New Years Levee",
-        "startDate": "2026-01-01 13:30:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Cornwall Town Hall",
-            "address": "15 Mercedes Drive, Cornwall, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23611526106752,
-                "longitude": -63.20694811827911
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Morell River Run Festival (Free Skating) 2025 New Years Levee",
-        "startDate": "2026-01-01 13:45:00",
-        "endDate": "2026-01-01 14:45:00",
-        "location": {
-            "@type": "Place",
-            "name": "Morell Credit Union Rink",
-            "address": "59 Queen Elizabeth, Morell, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.41485,
-                "longitude": -62.70246
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Garden Home 2025 New Years Levee",
-        "startDate": "2026-01-01 14:00:00",
-        "endDate": "2026-01-01 15:00:00",
+        "name": "Garden Home 2027 New Years Levee",
+        "startDate": "2027-01-01 14:00:00",
+        "endDate": "2027-01-01 15:00:00",
         "location": {
             "@type": "Place",
             "name": "Garden Home",
@@ -546,9 +155,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Benevolent Irish Society 2025 New Years Levee",
-        "startDate": "2026-01-01 14:00:00",
-        "endDate": "2026-01-01 16:00:00",
+        "name": "Benevolent Irish Society 2027 New Years Levee",
+        "startDate": "2027-01-01 14:00:00",
+        "endDate": "2027-01-01 16:00:00",
         "location": {
             "@type": "Place",
             "name": "Hon. Edward Whelan Irish Cultural Centre",
@@ -563,9 +172,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Murphy's Community Centre & The Alley 2025 New Years Levee",
-        "startDate": "2026-01-01 14:00:00",
-        "endDate": "2026-01-01 18:00:00",
+        "name": "The Alley 2027 New Years Levee",
+        "startDate": "2027-01-01 14:00:00",
+        "endDate": "2027-01-01 16:00:00",
         "location": {
             "@type": "Place",
             "name": "Murphy's Community Centre",
@@ -580,179 +189,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Royal Canadian Legion - Miscouche 2025 New Years Levee",
-        "startDate": "2026-01-01 14:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Miscouche Legion",
-            "address": "94 Main Drive, Miscouche, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.429863,
-                "longitude": -63.854943
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of Souris 2025 New Years Levee",
-        "startDate": "2026-01-01 14:30:00",
-        "endDate": "2026-01-01 16:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "Eastern Kings Sportsplex",
-            "address": "203 Main Street, Souris, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.353853,
-                "longitude": -62.237481
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Premier Bloyce Thompson 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 16:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "Confederation Centre of the Arts",
-            "address": "145 Richmond St, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.234419,
-                "longitude": -63.127261
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "200 Wing Royal Canadian Air Force Association 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 17:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "The Wing",
-            "address": "329 North Market Street, Summerside, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.394634,
-                "longitude": -63.793235
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Holy Cow 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 17:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Holy Cow Burgers & Wings",
-            "address": "7788 St Peter\u2019s Road, Morell, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.41633175304648,
-                "longitude": -62.71245285645736
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Bogside Brewing 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Bogside Brewing",
-            "address": "11 Brook Street, Montague, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.16648,
-                "longitude": -62.64722
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Royal Canadian Legion - Ellerslie 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 19:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Ellerslie Legion",
-            "address": "1136 Ellerslie Road, Ellerslie, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.604437,
-                "longitude": -63.939582
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Sport Page Club 2025 New Years Levee",
-        "startDate": "2026-01-01 16:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Sport Page Club",
-            "address": "236 Kent St, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.238245,
-                "longitude": -63.124147
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "North Rustico Lions Club 2025 New Years Levee",
-        "startDate": "2026-01-01 16:00:00",
-        "endDate": "2026-01-01 20:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "North Rustico Lions Club",
-            "address": "17 Timber Lane, Rustico, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.45726,
-                "longitude": -63.31535
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Olde Dublin Pub 2025 New Years Levee",
-        "startDate": "2026-01-01 16:00:00",
-        "endDate": "2026-01-01 22:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Olde Dublin Pub",
-            "address": "131 Sydney St., Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23374,
-                "longitude": -63.126028
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "The Factory Downtown 2025 New Years Levee",
-        "startDate": "2026-01-01 17:00:00",
-        "endDate": "2026-01-01 20:00:00",
+        "name": "The Factory Downtown 2027 New Years Levee",
+        "startDate": "2027-01-01 16:00:00",
+        "endDate": "2027-01-01 19:00:00",
         "location": {
             "@type": "Place",
             "name": "The Factory Downtown",
@@ -767,9 +206,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Charlottetown Firefighters Club 2025 New Years Levee",
-        "startDate": "2026-01-01 18:00:00",
-        "endDate": "2026-01-01 23:00:00",
+        "name": "Charlottetown Firefighters Club 2027 New Years Levee",
+        "startDate": "2027-01-01 18:00:00",
+        "endDate": "2027-01-01 22:30:00",
         "location": {
             "@type": "Place",
             "name": "Charlottetown Fire Department",
@@ -784,9 +223,9 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "PonyBoat Social Club 2025 New Years Levee",
-        "startDate": "2026-01-01 20:00:00",
-        "endDate": "2026-01-01 23:00:00",
+        "name": "PonyBoat Social Club 2027 New Years Levee",
+        "startDate": "2027-01-01 20:00:00",
+        "endDate": "2027-01-02 02:00:00",
         "location": {
             "@type": "Place",
             "name": "PonyBoat Social Club",

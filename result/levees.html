@@ -1,12 +1,12 @@
 <p>
-    This is the 2026 levee schedule for <strong>New Year's Day, January 1, 2026</strong> for Charlottetown and Prince Edward Island.
+    This is the 2027 levee schedule for <strong>New Year's Day, January 1, 2027</strong> for Charlottetown and Prince Edward Island.
 </p>
 <div class="noprint">
     <p>
-        This is the 21st year I've been collating and confirming this information. If you're new to all of this and want to give it a try, read <a href="http://ruk.ca/content/how-levee"><em>How to Levee</em></a>.
+        This is the 22nd year I've been collating and confirming this information. If you're new to all of this and want to give it a try, read <a href="http://ruk.ca/content/how-levee"><em>How to Levee</em></a>.
     </p>
     <p>
-        <b>The list of 47 levees across the Island, from Tignish through Souris, is complete.</b> All levees listed below have been confirmed with organizers: if you have cancellations to report, changes to the information below, or know of other levees, <a href="mailto:reinvented+levee@gmail.com?subject=2026%20Levee%20update">please drop me a line</a>.
+        Data is still being gathered, so the list is not yet complete. All levees listed below have been confirmed with organizers: if you have changes to the information below, or know of other levees, <a href="mailto:reinvented+levee@gmail.com?subject=2027%20Levee%20update">please drop me a line</a>.
     </p>
 </div>
 <style type="text/css">
@@ -17,6 +17,34 @@ font-size: 60%;
 span.toggler {
   padding-right: 20px;
 }
+p.toggles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4em 1.6em;
+  font-size: 125%;
+  margin: 1em 0;
+}
+
+p.toggles .toggler {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+
+p.toggles input[type="checkbox"] {
+  margin: 0;
+  transform: scale(1.3);
+  transform-origin: center;
+  cursor: pointer;
+}
+
+p.toggles strong {
+  cursor: pointer;
+}
+
 input[type="checkbox"] {
   zoom: 2;
 }
@@ -30,48 +58,108 @@ table.levees {
   letter-spacing: normal;
   font-size: 100%;
 }
-table p !important {
-  font-size: 100%;
+table p {
+  font-size: 100% !important;
 }
+table.levees td.levee_name {
+  font-size: 130%;
+}
+
+.levee_street, .levee_location {
+  font-size: 70%;
+}
+
+.levee_start, .levee_end {
+  font-size: 120%;
+}
+
 table.levees tr.cancelled {
   background: #f33;
   text-decoration: line-through;
 }
+
 @media print {
-table.levees tr.cancelled {
-  display:none;
-}
+  @page {
+    margin: 0.5in;
+  }
+
+  body,
+  .site-shell {
+    margin: 0!important;
+    padding: 0!important;
+    max-width: none!important;
+  }
+
+  /* Page furniture */
+  #block-ruk-minimal-search,
+  #block-ruk-minimal-breadcrumbs,
+  #block-ruk-minimal-hcard,
+  .skip-link,
+  .noprint,
+  p.toggles,
+  article p:first-child:has(+ .noprint) {
+    display: none!important;
+  }
+
+  /* Date, author, topics */
+  article div:has(+ .p-author),
+  article .p-author,
+  article .p-author + div {
+    display: none!important;
+  }
+
+  /* Comments, including the heading */
+  article section:has(.comment-form) {
+    display: none!important;
+  }
+
+  #logo img {
+    zoom: 0.5;
+  }
+
+  #block-ruk-minimal-page-title h1 {
+    zoom: 0.75;
+  }
+
   table.levees {
     font-size: 70%;
-    font-family: "Arial Narrow", Arial, sans-serif;
+    font-family: Arial Narrow, Arial, sans-serif;
   }
-  .levee_street {
-    font-size: 80%;
-    line-height: 1;
-    font-style: italics;
+
+  table.levees tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
+
+  table.levees + .noprint + p {
+    font-size: 70%!important;
+  }
+
+  table.levees tr.cancelled,
   .levee_accessible_title {
-    display: none;
+    display: none!important;
   }
-  body {
-    padding: 20px !important;
+
+  .levee_street {
+    font-size: 70%;
+    line-height: 1;
+    font-style: italic;
   }
-  .three-3x33 {
-    display: none;
+
+  table.levees td.levee_name a,
+  table.levees td.levee_name a:visited {
+    color: #000!important;
+    text-decoration: none!important;
+    background: none!important;
+    border: 0!important;
+    box-shadow: none!important;
   }
-  .toggles {
-    display: none;
-  }
-  .noprint {
-    display: none;
-  }
-  .block-field-blocknodearticlecomment-node-article {
-    display: none;
-  }
-  #block-claro-ruk-search, #whoami, #block-claro-hcard, .search-api-page-block-form-sea, .breadcrumb__item, .block-field-blocknodearticlecreated, .block-field-blocknodearticleuid, .block-field-blocknodearticlefield-topics  {
-    display: none;
+
+  table.levees td.levee_name a::after {
+    content: none!important;
   }
 }
+
 table.levees th {
   text-transform: uppercase;
   text-align: center;
@@ -81,9 +169,32 @@ table.levees td.levee_end
 {
 white-space: nowrap;
 }
-table.levees tr td:nth-child(3), table.levees tr td:nth-child(4), table.levees tr td:nth-child(5), table.levees tr td:nth-child(6) {
-  text-align: center;
+table.levees tr td:nth-child(4)  {
+  line-height: 1.5;
 }
+table.levees {
+  border-collapse: collapse;
+  border: 1px solid #b5b5b5;
+  width: 100%;
+}
+
+table.levees th,
+table.levees td {
+  border: 1px solid #b5b5b5;
+  padding: 0.35em 0.6em;
+  vertical-align: top;
+}
+
+table.levees thead th {
+  background-color: #f1f1f1;
+}
+
+/* optional: un-centre just the Organization column header */
+table.levees thead th.levee_name {
+  text-align: left;
+}
+
+
 @media (max-width: 600px) {
     .levee_accessible,
     .levee_address,
@@ -96,6 +207,9 @@ table.levees tr td:nth-child(3), table.levees tr td:nth-child(4), table.levees t
        padding-right: 0;
        width: 100%;
        margin: 0;
+    }
+    table.levees .levee_details {
+        display: none;
     }
 }
 </style><script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script>
@@ -179,389 +293,133 @@ jQuery('#charlottetownonly').change(function () {
 <table class='levees datatable'>
 	<thead>
 		<tr>
-			<th class='levee_name'>Organization</th>
-			<th class='levee_address'>Location</th>
-			<th class='levee_start'>Starts</th>
-			<th class='levee_end'>Ends</th>
-			<th class='levee_accessible'>♿<span class='levee_accessible_title'> Accessible</span></th>
-			<th class='levee_allages'><span class='levee_allages_title'>All Ages</span></th>
-		</tr></thead><tbody>
-		<tr class="charlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.23618,-63.12722#map=19/46.23618/-63.12722">Timothy's Coffee and Campbell Webster</a></td>
-			<td class="levee_address">Timothy's Coffee<br><span class='levee_street'>154 Great George Street, Charlottetown, PE</span></td>
-			<td class="levee_start">8:00 AM</td>
-			<td class="levee_end">10:00 AM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<th class='levee_name'>Organization &amp; Address</th>
+			<th>Starts</th>
+			<th>Ends</th>
+			<th class='levee_details'>Details</th>
+			</tr></thead><tbody>
 		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.231242,-63.136109#map=19/46.231242/-63.136109">Lieutenant Governor</a></td>
-			<td class="levee_address">Government House<br><span class='levee_street'>1 Terry Fox Drive, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>Lieutenant Governor</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.231242,-63.136109#map=19/46.231242/-63.136109">Government House<br><span class='levee_street'>1 Terry Fox Drive, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">10:00 AM</td>
 			<td class="levee_end">11:30 AM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_details">			♿ Accessible
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.231852630578,-63.133525904296#map=19/46.231852630578/-63.133525904296">Rotary Club of Charlottetown</a></td>
-			<td class="levee_address">Beaconsfield Carriage House<br><span class='levee_street'>2 Kent Street, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>Rotary Club of Charlottetown</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.231852630578,-63.133525904296#map=19/46.231852630578/-63.133525904296">Beaconsfield Carriage House<br><span class='levee_street'>2 Kent Street, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">10:00 AM</td>
 			<td class="levee_end">12:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_details">			♿ Accessible
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.235354,-63.129549#map=19/46.235354/-63.129549">Mayor of Charlottetown</a></td>
-			<td class="levee_address">Charlottetown City Hall<br><span class='levee_street'>199 Queen St, Charlottetown, PE</span></td>
-			<td class="levee_start">10:30 AM</td>
-			<td class="levee_end">12:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.708537,-64.227437#map=19/46.708537/-64.227437">Town of O'Leary</a></td>
-			<td class="levee_address">O'Leary Legion<br><span class='levee_street'>18 Community Street, O'Leary, PE</span></td>
+			<td class="levee_name"><b>University of PEI</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.25861,-63.13816#map=19/46.25861/-63.13816">Faculty of Sustainable Design Engineering<br><span class='levee_street'>550 University Ave., Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">11:00 AM</td>
 			<td class="levee_end">12:30 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_details">			♿ Accessible
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.25861,-63.13816#map=19/46.25861/-63.13816">University of PEI</a></td>
-			<td class="levee_address">Faculty of Sustainable Design Engineering<br><span class='levee_street'>550 University Ave., Charlottetown, PE</span></td>
-			<td class="levee_start">11:00 AM</td>
-			<td class="levee_end">12:30 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.415497001644,-62.70461045767#map=19/46.415497001644/-62.70461045767">Morell Fire Department</a></td>
-			<td class="levee_address">Morell Fire Hall<br><span class='levee_street'>15 Park Street, Morell, PE</span></td>
-			<td class="levee_start">11:00 AM</td>
-			<td class="levee_end">1:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.23058,-63.12783#map=19/46.23058/-63.12783">The Haviland Club</a></td>
-			<td class="levee_address">The Haviland Club<br><span class='levee_street'>2 Haviland St, Charlottetown, PE</span></td>
-			<td class="levee_start">11:00 AM</td>
-			<td class="levee_end">1:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="charlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.2334415,-63.1258487#map=19/46.2334415/-63.1258487">Gahan House</a></td>
-			<td class="levee_address">Gahan House<br><span class='levee_street'>126 Sydney Street, Charlottetown, PE</span></td>
-			<td class="levee_start">11:00 AM</td>
-			<td class="levee_end">2:00 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.253327025288,-63.691549901847#map=19/46.253327025288/-63.691549901847">Town of Borden-Carleton</a></td>
-			<td class="levee_address">Borden Legion<br><span class='levee_street'>240 Main Street, Borden-Carleton, PE</span></td>
-			<td class="levee_start">11:00 AM</td>
-			<td class="levee_end">2:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.236969,-63.11711#map=19/46.236969/-63.11711">HMCS Queen Charlotte</a></td>
-			<td class="levee_address">HMCS Queen Charlotte<br><span class='levee_street'>210 Water Street, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>HMCS Queen Charlotte</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.236969,-63.11711#map=19/46.236969/-63.11711"><span class='levee_street'>210 Water Street, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">11:30 AM</td>
 			<td class="levee_end">1:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.437315,-63.637422#map=19/46.437315/-63.637422">Mayor of Kensington</a></td>
-			<td class="levee_address">Family and Friends Restaurant<br><span class='levee_street'>45 Broadway St N, Kensington, PE</span></td>
-			<td class="levee_start">11:30 AM</td>
-			<td class="levee_end">1:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.3959,-63.79322#map=19/46.3959/-63.79322">Royal Canadian Legion - Summerside</a></td>
-			<td class="levee_address">Summerside Legion<br><span class='levee_street'>340 Notre Dame St., Summerside, PE</span></td>
-			<td class="levee_start">11:30 AM</td>
-			<td class="levee_end">1:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.22955,-63.12798#map=19/46.22955/-63.12798">Prince Edward Island Regiment</a></td>
-			<td class="levee_address">Col J David Stewart Armoury<br><span class='levee_street'>1 Haviland Street, Charlottetown, PE</span></td>
-			<td class="levee_start">12:00 PM</td>
-			<td class="levee_end">1:30 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.22673,-63.08747#map=19/46.22673/-63.08747">Town of Stratford</a></td>
-			<td class="levee_address">Stratford Town Centre<br><span class='levee_street'>234 Shakespeare Dr., Stratford, PE</span></td>
-			<td class="levee_start">12:00 PM</td>
-			<td class="levee_end">1:30 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_details">			♿ Accessible
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.252408,-63.115262#map=19/46.252408/-63.115262">PEI Brewing Company</a></td>
-			<td class="levee_address">PEI Brewing Company<br><span class='levee_street'>96 Kensington Road, Charlottetown, PE</span></td>
-			<td class="levee_start">12:00 PM</td>
-			<td class="levee_end">2:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.015096733829,-62.611953016439#map=19/46.015096733829/-62.611953016439">The Old General Catering House</a></td>
-			<td class="levee_address">The Old General Catering House<br><span class='levee_street'>9387 Main Street North, Murray River, PE</span></td>
-			<td class="levee_start">12:00 PM</td>
-			<td class="levee_end">2:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.742957828045,-64.167077758728#map=19/46.742957828045/-64.167077758728">West Prince Curling Club</a></td>
-			<td class="levee_address">Mill River Resort<br><span class='levee_street'>72 Mill River Resort Road, Woodstock, PE</span></td>
-			<td class="levee_start">12:00 PM</td>
-			<td class="levee_end">2:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_name"><b>Gahan House</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.2334415,-63.1258487#map=19/46.2334415/-63.1258487"><span class='levee_street'>126 Sydney Street, Charlottetown, PE</a></span></span></td>
+			<td class="levee_start">11:30 AM</td>
+			<td class="levee_end">3:30 PM</td>
+			<td class="levee_details">			⛔️ Not accessible
+			</td>		</tr>
 		<tr class="charlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.237382653388,-63.126085903063#map=19/46.237382653388/-63.126085903063">Hunter's Ale House</a></td>
-			<td class="levee_address">Hunter's Ale House<br><span class='levee_street'>185 Kent Street, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>Hunter's Ale House</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.237382653388,-63.126085903063#map=19/46.237382653388/-63.126085903063"><span class='levee_street'>185 Kent Street, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">12:00 PM</td>
 			<td class="levee_end">3:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.163479,-62.647043#map=19/46.163479/-62.647043">Copper Bottom Brewing</a></td>
-			<td class="levee_address">Copper Bottom Brewing<br><span class='levee_street'>567 Main Street, Montague, PE</span></td>
-			<td class="levee_start">12:00 PM</td>
-			<td class="levee_end">6:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.708537,-64.227437#map=19/46.708537/-64.227437">Royal Canadian Legion - O'Leary</a></td>
-			<td class="levee_address">O'Leary Legion<br><span class='levee_street'>69 Ellis Ave., O'Leary, PE</span></td>
-			<td class="levee_start">12:30 PM</td>
-			<td class="levee_end">7:00 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.23342,-63.12464#map=19/46.23342/-63.12464">Bishop of Charlottetown</a></td>
-			<td class="levee_address">SDU Place<br><span class='levee_street'>45 Great George Street, Charlottetown, PE</span></td>
-			<td class="levee_start">1:00 PM</td>
-			<td class="levee_end">2:00 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.41485,-62.70246#map=19/46.41485/-62.70246">Morell & Area Development Corporation</a></td>
-			<td class="levee_address">Morell Credit Union Rink<br><span class='levee_street'>59 Queen Elizabeth, Morell, PE</span></td>
-			<td class="levee_start">1:00 PM</td>
-			<td class="levee_end">3:00 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_details">			⛔️ Not accessible
+			</td>		</tr>
 		<tr class="charlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.233024,-63.12922#map=19/46.233024/-63.12922">Royal Canadian Legion - Charlottetown</a></td>
-			<td class="levee_address">Charlottetown Legion<br><span class='levee_street'>99 Pownal Street, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>St. John's & Victoria Lodge No. 1, A.F. & A.M.</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.23925,-63.1258#map=19/46.23925/-63.1258">Masonic Temple<br><span class='levee_street'>204 Hillsborough St., Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">1:00 PM</td>
 			<td class="levee_end">3:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="notcharlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.458652,-64.008398#map=19/46.458652/-64.008398">Royal Canadian Legion - Wellington</a></td>
-			<td class="levee_address">Wellington Legion<br><span class='levee_street'>97 Sunset Dr, Wellington, PE</span></td>
-			<td class="levee_start">1:00 PM</td>
-			<td class="levee_end">3:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="charlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.23925,-63.1258#map=19/46.23925/-63.1258">St. John's & Victoria Lodge No. 1, A.F. & A.M.</a></td>
-			<td class="levee_address">Masonic Temple<br><span class='levee_street'>204 Hillsborough St., Charlottetown, PE</span></td>
-			<td class="levee_start">1:00 PM</td>
-			<td class="levee_end">3:00 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="notcharlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.94878,-64.035537#map=19/46.94878/-64.035537">Royal Canadian Legion - Tignish</a></td>
-			<td class="levee_address">Tignish Legion<br><span class='levee_street'>221 Phillip Street, Tignish, PE</span></td>
+			<td class="levee_details">			⛔️ Not accessible
+			<br>🛑 19+ only
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
+		<tr class="charlottetown allages commercial">
+			<td class="levee_name"><b>John Brown Grille</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.233800915198,-63.126588560905#map=19/46.233800915198/-63.126588560905"><span class='levee_street'>132 Richmond Street, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">1:00 PM</td>
 			<td class="levee_end">5:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="charlottetown 19plus commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.22849269977,-63.217572230198#map=19/46.22849269977/-63.217572230198">Village Green Brewery </a></td>
-			<td class="levee_address">Village Green Brewery <br><span class='levee_street'>30 Church Street, Cornwall, PE</span></td>
-			<td class="levee_start">1:00 PM</td>
-			<td class="levee_end">6:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.393032,-63.790607#map=19/46.393032/-63.790607">City of Summerside</a></td>
-			<td class="levee_address">City Hall<br><span class='levee_street'>275 Fitzroy Street, Summerside, PE</span></td>
-			<td class="levee_start">1:30 PM</td>
-			<td class="levee_end">3:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.236115261068,-63.206948118279#map=19/46.236115261068/-63.206948118279">Town of Cornwall</a></td>
-			<td class="levee_address">Cornwall Town Hall<br><span class='levee_street'>15 Mercedes Drive, Cornwall, PE</span></td>
-			<td class="levee_start">1:30 PM</td>
-			<td class="levee_end">3:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.41485,-62.70246#map=19/46.41485/-62.70246">Morell River Run Festival (Free Skating)</a></td>
-			<td class="levee_address">Morell Credit Union Rink<br><span class='levee_street'>59 Queen Elizabeth, Morell, PE</span></td>
-			<td class="levee_start">1:45 PM</td>
-			<td class="levee_end">2:45 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_details">			♿ Accessible
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.25092,-63.1492#map=19/46.25092/-63.1492">Garden Home</a></td>
-			<td class="levee_address">Garden Home<br><span class='levee_street'>310 North River Road, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>Garden Home</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.25092,-63.1492#map=19/46.25092/-63.1492"><span class='levee_street'>310 North River Road, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">2:00 PM</td>
 			<td class="levee_end">3:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_details">			♿ Accessible
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.26162,-63.15587#map=19/46.26162/-63.15587">Benevolent Irish Society</a></td>
-			<td class="levee_address">Hon. Edward Whelan Irish Cultural Centre<br><span class='levee_street'>582 North River Road, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>Benevolent Irish Society</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.26162,-63.15587#map=19/46.26162/-63.15587">Hon. Edward Whelan Irish Cultural Centre<br><span class='levee_street'>582 North River Road, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">2:00 PM</td>
 			<td class="levee_end">4:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_details">			♿ Accessible
+			</td>		</tr>
 		<tr class="charlottetown 19plus commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.234996,-63.124575#map=19/46.234996/-63.124575">Murphy's Community Centre & The Alley</a></td>
-			<td class="levee_address">Murphy's Community Centre<br><span class='levee_street'>200 Richmond Street, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>The Alley</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.234996,-63.124575#map=19/46.234996/-63.124575">Murphy's Community Centre<br><span class='levee_street'>200 Richmond Street, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">2:00 PM</td>
-			<td class="levee_end">6:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="notcharlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.429863,-63.854943#map=19/46.429863/-63.854943">Royal Canadian Legion - Miscouche</a></td>
-			<td class="levee_address">Miscouche Legion<br><span class='levee_street'>94 Main Drive, Miscouche, PE</span></td>
-			<td class="levee_start">2:00 PM</td>
-			<td class="levee_end">6:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="notcharlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.353853,-62.237481#map=19/46.353853/-62.237481">Town of Souris</a></td>
-			<td class="levee_address">Eastern Kings Sportsplex<br><span class='levee_street'>203 Main Street, Souris, PE</span></td>
-			<td class="levee_start">2:30 PM</td>
-			<td class="levee_end">4:30 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="charlottetown allages noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.234419,-63.127261#map=19/46.234419/-63.127261">Premier Bloyce Thompson</a></td>
-			<td class="levee_address">Confederation Centre of the Arts<br><span class='levee_street'>145 Richmond St, Charlottetown, PE</span></td>
-			<td class="levee_start">3:00 PM</td>
-			<td class="levee_end">4:30 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.394634,-63.793235#map=19/46.394634/-63.793235">200 Wing Royal Canadian Air Force Association</a></td>
-			<td class="levee_address">The Wing<br><span class='levee_street'>329 North Market Street, Summerside, PE</span></td>
-			<td class="levee_start">3:00 PM</td>
-			<td class="levee_end">5:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="notcharlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.416331753046,-62.712452856457#map=19/46.416331753046/-62.712452856457">Holy Cow</a></td>
-			<td class="levee_address">Holy Cow Burgers & Wings<br><span class='levee_street'>7788 St Peter’s Road, Morell, PE</span></td>
-			<td class="levee_start">3:00 PM</td>
-			<td class="levee_end">5:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.16648,-62.64722#map=19/46.16648/-62.64722">Bogside Brewing</a></td>
-			<td class="levee_address">Bogside Brewing<br><span class='levee_street'>11 Brook Street, Montague, PE</span></td>
-			<td class="levee_start">3:00 PM</td>
-			<td class="levee_end">6:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
-		<tr class="notcharlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.604437,-63.939582#map=19/46.604437/-63.939582">Royal Canadian Legion - Ellerslie</a></td>
-			<td class="levee_address">Ellerslie Legion<br><span class='levee_street'>1136 Ellerslie Road, Ellerslie, PE</span></td>
-			<td class="levee_start">3:00 PM</td>
-			<td class="levee_end">7:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="charlottetown 19plus commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.238245,-63.124147#map=19/46.238245/-63.124147">Sport Page Club</a></td>
-			<td class="levee_address">Sport Page Club<br><span class='levee_street'>236 Kent St, Charlottetown, PE</span></td>
-			<td class="levee_start">4:00 PM</td>
-			<td class="levee_end">6:00 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="notcharlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.45726,-63.31535#map=19/46.45726/-63.31535">North Rustico Lions Club</a></td>
-			<td class="levee_address">North Rustico Lions Club<br><span class='levee_street'>17 Timber Lane, Rustico, PE</span></td>
-			<td class="levee_start">4:00 PM</td>
-			<td class="levee_end">8:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
-		<tr class="charlottetown 19plus commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.23374,-63.126028#map=19/46.23374/-63.126028">Olde Dublin Pub</a></td>
-			<td class="levee_address">Olde Dublin Pub<br><span class='levee_street'>131 Sydney St., Charlottetown, PE</span></td>
-			<td class="levee_start">4:00 PM</td>
-			<td class="levee_end">10:00 PM</td>
-			<td class="levee_accessible"><b>No</b></td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
+			<td class="levee_end">4:00 PM</td>
+			<td class="levee_details">			♿ Accessible
+			<br>🛑 19+ only
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown allages commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.237458483705,-63.125920019002#map=19/46.237458483705/-63.125920019002">The Factory Downtown</a></td>
-			<td class="levee_address">The Factory Downtown<br><span class='levee_street'>189 Kent Street, Charlottetown, PE</span></td>
-			<td class="levee_start">5:00 PM</td>
-			<td class="levee_end">8:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages">Yes</td>
-		</tr>
+			<td class="levee_name"><b>The Factory Downtown</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.237458483705,-63.125920019002#map=19/46.237458483705/-63.125920019002"><span class='levee_street'>189 Kent Street, Charlottetown, PE</a></span></span></td>
+			<td class="levee_start">4:00 PM</td>
+			<td class="levee_end">7:00 PM</td>
+			<td class="levee_details">			♿ Accessible
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 		<tr class="charlottetown 19plus noncommercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.235106,-63.130065#map=19/46.235106/-63.130065">Charlottetown Firefighters Club</a></td>
-			<td class="levee_address">Charlottetown Fire Department<br><span class='levee_street'>89 Kent Street, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>Charlottetown Firefighters Club</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.235106,-63.130065#map=19/46.235106/-63.130065">Charlottetown Fire Department<br><span class='levee_street'>89 Kent Street, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">6:00 PM</td>
-			<td class="levee_end">11:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
+			<td class="levee_end">10:30 PM</td>
+			<td class="levee_details">			♿ Accessible
+			<br>🛑 19+ only
+			</td>		</tr>
 		<tr class="charlottetown 19plus commercial">
-			<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=46.236715,-63.12716#map=19/46.236715/-63.12716">PonyBoat Social Club</a></td>
-			<td class="levee_address">PonyBoat Social Club<br><span class='levee_street'>157 Kent St, Charlottetown, PE</span></td>
+			<td class="levee_name"><b>PonyBoat Social Club</b><br>
+			<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=46.236715,-63.12716#map=19/46.236715/-63.12716"><span class='levee_street'>157 Kent St, Charlottetown, PE</a></span></span></td>
 			<td class="levee_start">8:00 PM</td>
-			<td class="levee_end">11:00 PM</td>
-			<td class="levee_accessible">Yes</td>
-			<td class="levee_allages"><b>No</b></td>
-		</tr>
+			<td class="levee_end">2:00 AM</td>
+			<td class="levee_details">			♿ Accessible
+			<br>🛑 19+ only
+			<br>🚾 Gender-inclusive washrooms
+			<br>🆓 Free food and/or drink
+			</td>		</tr>
 	</tbody>
 </table>
 <div class="noprint">
@@ -604,7 +462,7 @@ jQuery('#charlottetownonly').change(function () {
     </p>
     <blockquote>
         <p>
-            Schedule data from <a href="http://ruk.ca/levee-2026">ruk.ca/levee-2026</a> under a Creative Commons <a href="http://creativecommons.org/licenses/by-nc-sa/2.0/">Attribution, NonCommercial, ShareAlike License</a>.
+            Schedule data from <a href="http://ruk.ca/levee-2027">ruk.ca/levee-2027</a> under a Creative Commons <a href="http://creativecommons.org/licenses/by-nc-sa/2.0/">Attribution, NonCommercial, ShareAlike License</a>.
         </p>
     </blockquote>
     <p>
@@ -616,26 +474,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Timothy's Coffee and Campbell Webster 2025 New Years Levee",
-        "startDate": "2026-01-01 08:00:00",
-        "endDate": "2026-01-01 10:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Timothy's Coffee",
-            "address": "154 Great George Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23618,
-                "longitude": -63.12722
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Lieutenant Governor 2025 New Years Levee",
-        "startDate": "2026-01-01 10:00:00",
-        "endDate": "2026-01-01 11:30:00",
+        "name": "Lieutenant Governor 2027 New Years Levee",
+        "startDate": "2027-01-01 10:00:00",
+        "endDate": "2027-01-01 11:30:00",
         "location": {
             "@type": "Place",
             "name": "Government House",
@@ -650,9 +491,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Rotary Club of Charlottetown 2025 New Years Levee",
-        "startDate": "2026-01-01 10:00:00",
-        "endDate": "2026-01-01 12:00:00",
+        "name": "Rotary Club of Charlottetown 2027 New Years Levee",
+        "startDate": "2027-01-01 10:00:00",
+        "endDate": "2027-01-01 12:00:00",
         "location": {
             "@type": "Place",
             "name": "Beaconsfield Carriage House",
@@ -667,43 +508,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Mayor of Charlottetown 2025 New Years Levee",
-        "startDate": "2026-01-01 10:30:00",
-        "endDate": "2026-01-01 12:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Charlottetown City Hall",
-            "address": "199 Queen St, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.235354,
-                "longitude": -63.129549
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of O'Leary 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 12:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "O'Leary Legion",
-            "address": "18 Community Street, O'Leary, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.708537,
-                "longitude": -64.227437
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "University of PEI 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 12:30:00",
+        "name": "University of PEI 2027 New Years Levee",
+        "startDate": "2027-01-01 11:00:00",
+        "endDate": "2027-01-01 12:30:00",
         "location": {
             "@type": "Place",
             "name": "Faculty of Sustainable Design Engineering",
@@ -718,77 +525,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Morell Fire Department 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 13:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Morell Fire Hall",
-            "address": "15 Park Street, Morell, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.41549700164353,
-                "longitude": -62.70461045767023
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "The Haviland Club 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 13:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "The Haviland Club",
-            "address": "2 Haviland St, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23058,
-                "longitude": -63.12783
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Gahan House 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Gahan House",
-            "address": "126 Sydney Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.2334415,
-                "longitude": -63.1258487
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of Borden-Carleton 2025 New Years Levee",
-        "startDate": "2026-01-01 11:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Borden Legion",
-            "address": "240 Main Street, Borden-Carleton, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.25332702528792,
-                "longitude": -63.69154990184652
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "HMCS Queen Charlotte 2025 New Years Levee",
-        "startDate": "2026-01-01 11:30:00",
-        "endDate": "2026-01-01 13:00:00",
+        "name": "HMCS Queen Charlotte 2027 New Years Levee",
+        "startDate": "2027-01-01 11:30:00",
+        "endDate": "2027-01-01 13:00:00",
         "location": {
             "@type": "Place",
             "name": "HMCS Queen Charlotte",
@@ -803,128 +542,26 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Mayor of Kensington 2025 New Years Levee",
-        "startDate": "2026-01-01 11:30:00",
-        "endDate": "2026-01-01 13:00:00",
+        "name": "Gahan House 2027 New Years Levee",
+        "startDate": "2027-01-01 11:30:00",
+        "endDate": "2027-01-01 15:30:00",
         "location": {
             "@type": "Place",
-            "name": "Family and Friends Restaurant",
-            "address": "45 Broadway St N, Kensington, PE",
+            "name": "Gahan House",
+            "address": "126 Sydney Street, Charlottetown, PE",
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 46.437315,
-                "longitude": -63.637422
+                "latitude": 46.2334415,
+                "longitude": -63.1258487
             }
         }
     },
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Royal Canadian Legion - Summerside 2025 New Years Levee",
-        "startDate": "2026-01-01 11:30:00",
-        "endDate": "2026-01-01 13:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Summerside Legion",
-            "address": "340 Notre Dame St., Summerside, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.3959,
-                "longitude": -63.79322
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Prince Edward Island Regiment 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 13:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "Col J David Stewart Armoury",
-            "address": "1 Haviland Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.22955,
-                "longitude": -63.12798
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of Stratford 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 13:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "Stratford Town Centre",
-            "address": "234 Shakespeare Dr., Stratford, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.22673,
-                "longitude": -63.08747
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "PEI Brewing Company 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "PEI Brewing Company",
-            "address": "96 Kensington Road, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.252408,
-                "longitude": -63.115262
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "The Old General Catering House 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "The Old General Catering House",
-            "address": "9387 Main Street North, Murray River, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.01509673382914,
-                "longitude": -62.6119530164391
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "West Prince Curling Club 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Mill River Resort",
-            "address": "72 Mill River Resort Road, Woodstock, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.742957828045284,
-                "longitude": -64.16707775872828
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Hunter's Ale House 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 15:00:00",
+        "name": "Hunter's Ale House 2027 New Years Levee",
+        "startDate": "2027-01-01 12:00:00",
+        "endDate": "2027-01-01 15:00:00",
         "location": {
             "@type": "Place",
             "name": "Hunter's Ale House",
@@ -939,111 +576,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Copper Bottom Brewing 2025 New Years Levee",
-        "startDate": "2026-01-01 12:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Copper Bottom Brewing",
-            "address": "567 Main Street, Montague, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.163479,
-                "longitude": -62.647043
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Royal Canadian Legion - O'Leary 2025 New Years Levee",
-        "startDate": "2026-01-01 12:30:00",
-        "endDate": "2025-01-01 19:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "O'Leary Legion",
-            "address": "69 Ellis Ave., O'Leary, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.708537,
-                "longitude": -64.227437
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Bishop of Charlottetown 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 14:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "SDU Place",
-            "address": "45 Great George Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23342,
-                "longitude": -63.12464
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Morell & Area Development Corporation 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Morell Credit Union Rink",
-            "address": "59 Queen Elizabeth, Morell, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.41485,
-                "longitude": -62.70246
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Royal Canadian Legion - Charlottetown 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Charlottetown Legion",
-            "address": "99 Pownal Street, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.233024,
-                "longitude": -63.12922
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Royal Canadian Legion - Wellington 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Wellington Legion",
-            "address": "97 Sunset Dr, Wellington, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.458652,
-                "longitude": -64.008398
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "St. John's & Victoria Lodge No. 1, A.F. & A.M. 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 15:00:00",
+        "name": "St. John's & Victoria Lodge No. 1, A.F. & A.M. 2027 New Years Levee",
+        "startDate": "2027-01-01 13:00:00",
+        "endDate": "2027-01-01 15:00:00",
         "location": {
             "@type": "Place",
             "name": "Masonic Temple",
@@ -1058,94 +593,26 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Royal Canadian Legion - Tignish 2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 17:00:00",
+        "name": "John Brown Grille 2027 New Years Levee",
+        "startDate": "2027-01-01 13:00:00",
+        "endDate": "2027-01-01 17:00:00",
         "location": {
             "@type": "Place",
-            "name": "Tignish Legion",
-            "address": "221 Phillip Street, Tignish, PE",
+            "name": "John Brown Grille",
+            "address": "132 Richmond Street, Charlottetown, PE",
             "geo": {
                 "@type": "GeoCoordinates",
-                "latitude": 46.94878,
-                "longitude": -64.035537
+                "latitude": 46.23380091519758,
+                "longitude": -63.12658856090463
             }
         }
     },
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Village Green Brewery  2025 New Years Levee",
-        "startDate": "2026-01-01 13:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Village Green Brewery ",
-            "address": "30 Church Street, Cornwall, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.22849269976965,
-                "longitude": -63.217572230197526
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "City of Summerside 2025 New Years Levee",
-        "startDate": "2026-01-01 13:30:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "City Hall",
-            "address": "275 Fitzroy Street, Summerside, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.393032,
-                "longitude": -63.790607
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of Cornwall 2025 New Years Levee",
-        "startDate": "2026-01-01 13:30:00",
-        "endDate": "2026-01-01 15:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Cornwall Town Hall",
-            "address": "15 Mercedes Drive, Cornwall, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23611526106752,
-                "longitude": -63.20694811827911
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Morell River Run Festival (Free Skating) 2025 New Years Levee",
-        "startDate": "2026-01-01 13:45:00",
-        "endDate": "2026-01-01 14:45:00",
-        "location": {
-            "@type": "Place",
-            "name": "Morell Credit Union Rink",
-            "address": "59 Queen Elizabeth, Morell, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.41485,
-                "longitude": -62.70246
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Garden Home 2025 New Years Levee",
-        "startDate": "2026-01-01 14:00:00",
-        "endDate": "2026-01-01 15:00:00",
+        "name": "Garden Home 2027 New Years Levee",
+        "startDate": "2027-01-01 14:00:00",
+        "endDate": "2027-01-01 15:00:00",
         "location": {
             "@type": "Place",
             "name": "Garden Home",
@@ -1160,9 +627,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Benevolent Irish Society 2025 New Years Levee",
-        "startDate": "2026-01-01 14:00:00",
-        "endDate": "2026-01-01 16:00:00",
+        "name": "Benevolent Irish Society 2027 New Years Levee",
+        "startDate": "2027-01-01 14:00:00",
+        "endDate": "2027-01-01 16:00:00",
         "location": {
             "@type": "Place",
             "name": "Hon. Edward Whelan Irish Cultural Centre",
@@ -1177,9 +644,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Murphy's Community Centre & The Alley 2025 New Years Levee",
-        "startDate": "2026-01-01 14:00:00",
-        "endDate": "2026-01-01 18:00:00",
+        "name": "The Alley 2027 New Years Levee",
+        "startDate": "2027-01-01 14:00:00",
+        "endDate": "2027-01-01 16:00:00",
         "location": {
             "@type": "Place",
             "name": "Murphy's Community Centre",
@@ -1194,179 +661,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Royal Canadian Legion - Miscouche 2025 New Years Levee",
-        "startDate": "2026-01-01 14:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Miscouche Legion",
-            "address": "94 Main Drive, Miscouche, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.429863,
-                "longitude": -63.854943
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Town of Souris 2025 New Years Levee",
-        "startDate": "2026-01-01 14:30:00",
-        "endDate": "2026-01-01 16:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "Eastern Kings Sportsplex",
-            "address": "203 Main Street, Souris, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.353853,
-                "longitude": -62.237481
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Premier Bloyce Thompson 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 16:30:00",
-        "location": {
-            "@type": "Place",
-            "name": "Confederation Centre of the Arts",
-            "address": "145 Richmond St, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.234419,
-                "longitude": -63.127261
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "200 Wing Royal Canadian Air Force Association 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 17:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "The Wing",
-            "address": "329 North Market Street, Summerside, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.394634,
-                "longitude": -63.793235
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Holy Cow 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 17:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Holy Cow Burgers & Wings",
-            "address": "7788 St Peter\u2019s Road, Morell, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.41633175304648,
-                "longitude": -62.71245285645736
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Bogside Brewing 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Bogside Brewing",
-            "address": "11 Brook Street, Montague, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.16648,
-                "longitude": -62.64722
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Royal Canadian Legion - Ellerslie 2025 New Years Levee",
-        "startDate": "2026-01-01 15:00:00",
-        "endDate": "2026-01-01 19:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Ellerslie Legion",
-            "address": "1136 Ellerslie Road, Ellerslie, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.604437,
-                "longitude": -63.939582
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Sport Page Club 2025 New Years Levee",
-        "startDate": "2026-01-01 16:00:00",
-        "endDate": "2026-01-01 18:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Sport Page Club",
-            "address": "236 Kent St, Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.238245,
-                "longitude": -63.124147
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "North Rustico Lions Club 2025 New Years Levee",
-        "startDate": "2026-01-01 16:00:00",
-        "endDate": "2026-01-01 20:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "North Rustico Lions Club",
-            "address": "17 Timber Lane, Rustico, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.45726,
-                "longitude": -63.31535
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "Olde Dublin Pub 2025 New Years Levee",
-        "startDate": "2026-01-01 16:00:00",
-        "endDate": "2026-01-01 22:00:00",
-        "location": {
-            "@type": "Place",
-            "name": "Olde Dublin Pub",
-            "address": "131 Sydney St., Charlottetown, PE",
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": 46.23374,
-                "longitude": -63.126028
-            }
-        }
-    },
-    {
-        "@context": "http:\/\/schema.org",
-        "@type": "Event",
-        "name": "The Factory Downtown 2025 New Years Levee",
-        "startDate": "2026-01-01 17:00:00",
-        "endDate": "2026-01-01 20:00:00",
+        "name": "The Factory Downtown 2027 New Years Levee",
+        "startDate": "2027-01-01 16:00:00",
+        "endDate": "2027-01-01 19:00:00",
         "location": {
             "@type": "Place",
             "name": "The Factory Downtown",
@@ -1381,9 +678,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "Charlottetown Firefighters Club 2025 New Years Levee",
-        "startDate": "2026-01-01 18:00:00",
-        "endDate": "2026-01-01 23:00:00",
+        "name": "Charlottetown Firefighters Club 2027 New Years Levee",
+        "startDate": "2027-01-01 18:00:00",
+        "endDate": "2027-01-01 22:30:00",
         "location": {
             "@type": "Place",
             "name": "Charlottetown Fire Department",
@@ -1398,9 +695,9 @@ jQuery('#charlottetownonly').change(function () {
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
-        "name": "PonyBoat Social Club 2025 New Years Levee",
-        "startDate": "2026-01-01 20:00:00",
-        "endDate": "2026-01-01 23:00:00",
+        "name": "PonyBoat Social Club 2027 New Years Levee",
+        "startDate": "2027-01-01 20:00:00",
+        "endDate": "2027-01-02 02:00:00",
         "location": {
             "@type": "Place",
             "name": "PonyBoat Social Club",

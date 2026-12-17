@@ -25,7 +25,7 @@
   * WITHOUT ANY WARRANTY; without even the implied warranty of
   * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
   *
-  * @version 1.6, December 9, 2025
+  * @version 1.6, December 17, 2026
   * @link https://github.com/reinvented/levees
   * @author Peter Rukavina <peter@rukavina.net>
   * @copyright Copyright &copy; 2018, Reinvented Inc.
@@ -148,7 +148,7 @@ function makeJSONLD($row) {
   $tmp = array();
   $tmp['@context'] = "http://schema.org";
   $tmp['@type'] = "Event";
-  $tmp['name'] = $row['name'] . " 2025 New Years Levee";
+  $tmp['name'] = $row['name'] . " 2027 New Years Levee";
   $tmp['startDate'] = $row['startDate'];
   $tmp['endDate'] = $row['endDate'];
   $tmp['location'] = array();
@@ -169,7 +169,7 @@ function makeGeoJSON($row, $counter) {
   $tmp['geometry']['type'] = "Point";
   $tmp['geometry']['coordinates'] = array($row['longitude'], $row['latitude']);
   $tmp['properties'] = array();
-  $tmp['properties']['name'] = $row['name'] . " 2025 New Years Levee";
+  $tmp['properties']['name'] = $row['name'] . " 2027 New Years Levee";
   $tmp['properties']['location'] = $row['location_name'];
   $tmp['properties']['address'] = $row['location_address'];
   $tmp['properties']['startDate'] = $row['startDate'];
@@ -179,7 +179,7 @@ function makeGeoJSON($row, $counter) {
 }
 
 function makeHTMLheader() {
-  return "<table class='levees datatable'>\n\t<thead>\n\t\t<tr>\n\t\t\t<th class='levee_name'>Organization</th>\n\t\t\t<th class='levee_address'>Location</th>\n\t\t\t<th class='levee_start'>Starts</th>\n\t\t\t<th class='levee_end'>Ends</th>\n\t\t\t<th class='levee_accessible'>♿<span class='levee_accessible_title'> Accessible</span></th>\n\t\t\t<th class='levee_allages'><span class='levee_allages_title'>All Ages</span></th>\n\t\t</tr></thead><tbody>\n";
+  return "<table class='levees datatable'>\n\t<thead>\n\t\t<tr>\n\t\t\t<th class='levee_name'>Organization &amp; Address</th>\n\t\t\t<th>Starts</th>\n\t\t\t<th>Ends</th>\n\t\t\t<th class='levee_details'>Details</th>\n\t\t\t</tr></thead><tbody>\n";
 }
 
 function makeHTML($row) {
@@ -212,29 +212,45 @@ function makeHTML($row) {
   $allclasses = implode(' ', $classes);
 
   $tmp .= "\t\t" . '<tr class="' . $allclasses . '">' . "\n";
-  $tmp .= "\t\t\t" . '<td class="levee_name"><a href="http://www.openstreetmap.org/search?query=' . $row['latitude'] . "," . $row['longitude'] . '#map=19/' . $row['latitude'] . '/' . $row['longitude'] . '">' . $row['name'] . '</a></td>' . "\n";
-  $tmp .= "\t\t\t" . '<td class="levee_address">' . $row['location_name']  . "<br><span class='levee_street'>" . $row['location_address'] . '</span></td>' . "\n";
+  $tmp .= "\t\t\t" . '<td class="levee_name"><b>' . $row['name'] . '</b><br>' . "\n";
+  $tmp .= "\t\t\t" . '<span class="levee_location"><a href="http://www.openstreetmap.org/search?query=' . $row['latitude'] . "," . $row['longitude'] . '#map=19/' . $row['latitude'] . '/' . $row['longitude'] . '">';
+  if  ($row['location_name'] != $row['name']) {
+    $tmp .= $row['location_name'] . "<br>";
+  }
+  $tmp .= "<span class='levee_street'>" . $row['location_address'] . '</a></span></span></td>' . "\n";
   $tmp .= "\t\t\t" . '<td class="levee_start">' . strftime_compat("%l:%M %p", $start_number) . '</td>'. "\n";
   $tmp .= "\t\t\t" . '<td class="levee_end">' . strftime_compat("%l:%M %p", $end_number) . '</td>'. "\n";
+
+  $tmp .= "\t\t\t" . '<td class="levee_details">';
+
   if ($row['accessible']) {
-    $tmp .= "\t\t\t" . '<td class="levee_accessible">Yes</td>'. "\n";
+    $tmp .= "\t\t\t" . '♿ Accessible'. "\n";
   }
   else {
-    $tmp .= "\t\t\t" . '<td class="levee_accessible"><b>No</b></td>'. "\n";
+    $tmp .= "\t\t\t" . '⛔️ Not accessible'. "\n";
   }
-  if ($row['allages']) {
-    $tmp .= "\t\t\t" . '<td class="levee_allages">Yes</td>'. "\n";
+
+  if (!$row['allages']) {
+    $tmp .= "\t\t\t" . '<br>🛑 19+ only'. "\n";
   }
-  else {
-    $tmp .= "\t\t\t" . '<td class="levee_allages"><b>No</b></td>'. "\n";
+
+  if ($row['genderinclusive']) {
+    $tmp .= "\t\t\t" . '<br>🚾 Gender-inclusive washrooms'. "\n";
   }
+
+  if ($row['genderinclusive']) {
+    $tmp .= "\t\t\t" . '<br>🆓 Free food and/or drink'. "\n";
+  }
+
+  $tmp .= "\t\t\t" . '</td>';
+
   $tmp .= "\t\t" . '</tr>' . "\n";
   return $tmp;
 }
 
 function makeICalendar($row) {
   $vEvent = new Eluceo\iCal\Domain\Entity\Event();
-  $vEvent->setSummary($row['name'] . " 2025 New Years Levee");
+  $vEvent->setSummary($row['name'] . " 2027 New Years Levee");
   $vEvent->setLocation(new Location($row['location_name'] . "\n" . $row['location_address'], $row['location_name'], $row['latitude'] . "," . $row['longitude']));
   $start = new DateTime(DateTimeImmutable::createFromFormat('Y-m-d H:i:s', $row['startDate']), false);
 

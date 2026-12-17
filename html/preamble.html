@@ -1,12 +1,12 @@
 <p>
-    This is the 2026 levee schedule for <strong>New Year's Day, January 1, 2026</strong> for Charlottetown and Prince Edward Island.
+    This is the 2027 levee schedule for <strong>New Year's Day, January 1, 2027</strong> for Charlottetown and Prince Edward Island.
 </p>
 <div class="noprint">
     <p>
-        This is the 21st year I've been collating and confirming this information. If you're new to all of this and want to give it a try, read <a href="http://ruk.ca/content/how-levee"><em>How to Levee</em></a>.
+        This is the 22nd year I've been collating and confirming this information. If you're new to all of this and want to give it a try, read <a href="http://ruk.ca/content/how-levee"><em>How to Levee</em></a>.
     </p>
     <p>
-        <b>The list of 47 levees across the Island, from Tignish through Souris, is complete.</b> All levees listed below have been confirmed with organizers: if you have cancellations to report, changes to the information below, or know of other levees, <a href="mailto:reinvented+levee@gmail.com?subject=2026%20Levee%20update">please drop me a line</a>.
+        Data is still being gathered, so the list is not yet complete. All levees listed below have been confirmed with organizers: if you have changes to the information below, or know of other levees, <a href="mailto:reinvented+levee@gmail.com?subject=2027%20Levee%20update">please drop me a line</a>.
     </p>
 </div>
 <style type="text/css">
@@ -17,6 +17,34 @@ font-size: 60%;
 span.toggler {
   padding-right: 20px;
 }
+p.toggles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4em 1.6em;
+  font-size: 125%;
+  margin: 1em 0;
+}
+
+p.toggles .toggler {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+
+p.toggles input[type="checkbox"] {
+  margin: 0;
+  transform: scale(1.3);
+  transform-origin: center;
+  cursor: pointer;
+}
+
+p.toggles strong {
+  cursor: pointer;
+}
+
 input[type="checkbox"] {
   zoom: 2;
 }
@@ -30,48 +58,108 @@ table.levees {
   letter-spacing: normal;
   font-size: 100%;
 }
-table p !important {
-  font-size: 100%;
+table p {
+  font-size: 100% !important;
 }
+table.levees td.levee_name {
+  font-size: 130%;
+}
+
+.levee_street, .levee_location {
+  font-size: 70%;
+}
+
+.levee_start, .levee_end {
+  font-size: 120%;
+}
+
 table.levees tr.cancelled {
   background: #f33;
   text-decoration: line-through;
 }
+
 @media print {
-table.levees tr.cancelled {
-  display:none;
-}
+  @page {
+    margin: 0.5in;
+  }
+
+  body,
+  .site-shell {
+    margin: 0!important;
+    padding: 0!important;
+    max-width: none!important;
+  }
+
+  /* Page furniture */
+  #block-ruk-minimal-search,
+  #block-ruk-minimal-breadcrumbs,
+  #block-ruk-minimal-hcard,
+  .skip-link,
+  .noprint,
+  p.toggles,
+  article p:first-child:has(+ .noprint) {
+    display: none!important;
+  }
+
+  /* Date, author, topics */
+  article div:has(+ .p-author),
+  article .p-author,
+  article .p-author + div {
+    display: none!important;
+  }
+
+  /* Comments, including the heading */
+  article section:has(.comment-form) {
+    display: none!important;
+  }
+
+  #logo img {
+    zoom: 0.5;
+  }
+
+  #block-ruk-minimal-page-title h1 {
+    zoom: 0.75;
+  }
+
   table.levees {
     font-size: 70%;
-    font-family: "Arial Narrow", Arial, sans-serif;
+    font-family: Arial Narrow, Arial, sans-serif;
   }
-  .levee_street {
-    font-size: 80%;
-    line-height: 1;
-    font-style: italics;
+
+  table.levees tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
+
+  table.levees + .noprint + p {
+    font-size: 70%!important;
+  }
+
+  table.levees tr.cancelled,
   .levee_accessible_title {
-    display: none;
+    display: none!important;
   }
-  body {
-    padding: 20px !important;
+
+  .levee_street {
+    font-size: 70%;
+    line-height: 1;
+    font-style: italic;
   }
-  .three-3x33 {
-    display: none;
+
+  table.levees td.levee_name a,
+  table.levees td.levee_name a:visited {
+    color: #000!important;
+    text-decoration: none!important;
+    background: none!important;
+    border: 0!important;
+    box-shadow: none!important;
   }
-  .toggles {
-    display: none;
-  }
-  .noprint {
-    display: none;
-  }
-  .block-field-blocknodearticlecomment-node-article {
-    display: none;
-  }
-  #block-claro-ruk-search, #whoami, #block-claro-hcard, .search-api-page-block-form-sea, .breadcrumb__item, .block-field-blocknodearticlecreated, .block-field-blocknodearticleuid, .block-field-blocknodearticlefield-topics  {
-    display: none;
+
+  table.levees td.levee_name a::after {
+    content: none!important;
   }
 }
+
 table.levees th {
   text-transform: uppercase;
   text-align: center;
@@ -81,9 +169,32 @@ table.levees td.levee_end
 {
 white-space: nowrap;
 }
-table.levees tr td:nth-child(3), table.levees tr td:nth-child(4), table.levees tr td:nth-child(5), table.levees tr td:nth-child(6) {
-  text-align: center;
+table.levees tr td:nth-child(4)  {
+  line-height: 1.5;
 }
+table.levees {
+  border-collapse: collapse;
+  border: 1px solid #b5b5b5;
+  width: 100%;
+}
+
+table.levees th,
+table.levees td {
+  border: 1px solid #b5b5b5;
+  padding: 0.35em 0.6em;
+  vertical-align: top;
+}
+
+table.levees thead th {
+  background-color: #f1f1f1;
+}
+
+/* optional: un-centre just the Organization column header */
+table.levees thead th.levee_name {
+  text-align: left;
+}
+
+
 @media (max-width: 600px) {
     .levee_accessible,
     .levee_address,
@@ -96,6 +207,9 @@ table.levees tr td:nth-child(3), table.levees tr td:nth-child(4), table.levees t
        padding-right: 0;
        width: 100%;
        margin: 0;
+    }
+    table.levees .levee_details {
+        display: none;
     }
 }
 </style><script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script>

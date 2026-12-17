@@ -1,10 +1,10 @@
 # levees
 
-For the last 20 years (with years off for COVID in 2021 and 2022) I've been maintaining a web schedule of the New Years Day levees held annually in Charlottetown, Prince Edward Island, Canada and area on my blog, [ruk.ca](https://ruk.ca).
+For the last 22 years (with years off for COVID in 2021 and 2022) I've been maintaining a web schedule of the New Years Day levees held annually in Charlottetown, Prince Edward Island, Canada and area on my blog, [ruk.ca](https://ruk.ca).
 
 This year's version is online at:
 
-[https://ruk.ca/levee-2025](https://ruk.ca/levee-2025)
+[https://ruk.ca/levee-2027](https://ruk.ca/levee-2027)
 
 In the early days, I maintained the data for the levees as a simple HTML table. As the list grew to include more levees than ever, and with a desire to emit the schedule data in a variety of forms, I began to maintain the schedule in an SQLite database, and to use a simple PHP script, included here, to generate derivatives:
 
@@ -22,6 +22,10 @@ For making iCalendar files, [eluceo/ical](https://github.com/markuspoerschke/iCa
 
 ## Changelog
 
+### Notes for 2027
+* I added information about gender-inclusive washrooms and whether or not free food is provided.
+* Because of the new information, I changed the table format to put all the details into a "Details" column on the table.
+* I improved the print styles to allow for a better experience when printing the schedule.
 ### Notes for 2023
 * Code will need to be updated for PHP 9 -- strftime() is deprecated.
 ### New for 2019
