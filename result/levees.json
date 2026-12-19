@@ -121,6 +121,23 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
+        "name": "Haviland House 2027 New Years Levee",
+        "startDate": "2027-01-01 11:00:00",
+        "endDate": "2027-01-01 13:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "Haviland House",
+            "address": "2 Haviland St, Charlottetown, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.23058,
+                "longitude": -63.12783
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
         "name": "Town of Borden-Carleton 2027 New Years Levee",
         "startDate": "2027-01-01 11:00:00",
         "endDate": "2027-01-01 16:00:00",
@@ -189,6 +206,23 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
+        "name": "Prince Edward Island Regiment 2027 New Years Levee",
+        "startDate": "2027-01-01 12:00:00",
+        "endDate": "2027-01-01 13:30:00",
+        "location": {
+            "@type": "Place",
+            "name": "Col J David Stewart Armoury",
+            "address": "1 Haviland Street, Charlottetown, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.22955,
+                "longitude": -63.12798
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
         "name": "Town of Stratford 2027 New Years Levee",
         "startDate": "2027-01-01 12:00:00",
         "endDate": "2027-01-01 13:30:00",
@@ -240,6 +274,23 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
+        "name": "Morell & Area Development Corporation 2027 New Years Levee",
+        "startDate": "2027-01-01 13:00:00",
+        "endDate": "2027-01-01 15:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "Morell Credit Union Rink",
+            "address": "59 Queen Elizabeth, Morell, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.41485,
+                "longitude": -62.70246
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
         "name": "Royal Canadian Legion - Charlottetown 2027 New Years Levee",
         "startDate": "2027-01-01 13:00:00",
         "endDate": "2027-01-01 15:00:00",
@@ -285,6 +336,23 @@
                 "@type": "GeoCoordinates",
                 "latitude": 46.23380091519758,
                 "longitude": -63.12658856090463
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
+        "name": "City of Summerside 2027 New Years Levee",
+        "startDate": "2027-01-01 13:30:00",
+        "endDate": "2027-01-01 15:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "City Hall",
+            "address": "275 Fitzroy Street, Summerside, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.393032,
+                "longitude": -63.790607
             }
         }
     },
@@ -359,6 +427,23 @@
     {
         "@context": "http:\/\/schema.org",
         "@type": "Event",
+        "name": "The Oak Downtown 2027 New Years Levee",
+        "startDate": "2027-01-01 14:00:00",
+        "endDate": "2027-01-01 16:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "The Oak Downtown",
+            "address": "156 Great George Street, Charlottetown, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.236608827122176,
+                "longitude": -63.12766067439881
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
         "name": "Premier Rob Lantz (Charlottetown) 2027 New Years Levee",
         "startDate": "2027-01-01 15:00:00",
         "endDate": "2027-01-01 16:30:00",
@@ -387,6 +472,23 @@
                 "@type": "GeoCoordinates",
                 "latitude": 46.394634,
                 "longitude": -63.793235
+            }
+        }
+    },
+    {
+        "@context": "http:\/\/schema.org",
+        "@type": "Event",
+        "name": "Holy Cow 2027 New Years Levee",
+        "startDate": "2027-01-01 15:00:00",
+        "endDate": "2027-01-01 17:00:00",
+        "location": {
+            "@type": "Place",
+            "name": "Holy Cow Burgers & Wings",
+            "address": "7788 St Peter\u2019s Road, Morell, PE",
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 46.41633175304648,
+                "longitude": -62.71245285645736
             }
         }
     },
